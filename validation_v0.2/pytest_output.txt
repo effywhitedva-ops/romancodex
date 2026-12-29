@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /workspace/romancodex/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /workspace/romancodex
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 27 items
+
+tests/test_romancodex.py::test_inspect_real_metadata[real_wfi02_f106] PASSED [  3%]
+tests/test_romancodex.py::test_inspect_real_metadata[real_wfi13_f062] PASSED [  7%]
+tests/test_romancodex.py::test_sci_flux_conservation_and_nan_positions[real_wfi02_f106] PASSED [ 11%]
+tests/test_romancodex.py::test_sci_flux_conservation_and_nan_positions[real_wfi13_f062] PASSED [ 14%]
+tests/test_romancodex.py::test_full_export_sci_conservation PASSED       [ 18%]
+tests/test_romancodex.py::test_dq_lossless[real_wfi02_f106] PASSED       [ 22%]
+tests/test_romancodex.py::test_dq_lossless[real_wfi13_f062] PASSED       [ 25%]
+tests/test_romancodex.py::test_gwcs_to_fits_residual_below_target[real_wfi02_f106] PASSED [ 29%]
+tests/test_romancodex.py::test_gwcs_to_fits_residual_below_target[real_wfi13_f062] PASSED [ 33%]
+tests/test_romancodex.py::test_residual_threshold_warning_and_error PASSED [ 37%]
+tests/test_romancodex.py::test_provenance_sha256_matches_disk PASSED     [ 40%]
+tests/test_romancodex.py::test_cutout_outside_footprint_raises PASSED    [ 44%]
+tests/test_romancodex.py::test_edge_cutout_is_clipped PASSED             [ 48%]
+tests/test_romancodex.py::test_cli_inspect_both_languages PASSED         [ 51%]
+tests/test_romancodex.py::test_cli_cutout_and_export_both_languages PASSED [ 55%]
+tests/test_romancodex.py::test_cli_outside_footprint_error_languages PASSED [ 59%]
+tests/test_romancodex.py::test_cli_corrupt_and_non_wfi_files PASSED      [ 62%]
+tests/test_romancodex.py::test_cli_threshold_error_mode PASSED           [ 66%]
+tests/test_v02_features.py::test_native_gwcs_embedded_in_fits_and_asdf_l2 PASSED [ 70%]
+tests/test_v02_features.py::test_native_gwcs_and_extra_planes_l3_mosaic PASSED [ 74%]
+tests/test_v02_features.py::test_extra_planes_l2_all PASSED              [ 77%]
+tests/test_v02_features.py::test_inverse_residual_headers_and_threshold PASSED [ 81%]
+tests/test_v02_features.py::test_fitting_options_auto_and_fit_region_comparison PASSED [ 85%]
+tests/test_v02_features.py::test_rectangular_cutouts_pix_and_arcsec PASSED [ 88%]
+tests/test_v02_features.py::test_fetch_missions_live_and_remote_header_integrity PASSED [ 92%]
+tests/test_v02_features.py::test_fetch_missions_fallback_unit PASSED     [ 96%]
+tests/test_v02_features.py::test_checksum_mismatch_and_invalid_cli_options_unit PASSED [100%]
+
+======================== 27 passed in 75.65s (0:01:15) =========================

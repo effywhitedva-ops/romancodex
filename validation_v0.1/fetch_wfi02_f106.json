@@ -1,0 +1,25 @@
+[
+  {
+    "obs_id": "r0100601001001003011_0001_wfi02_f106",
+    "obsid": "455340480",
+    "program": "1006",
+    "detector": "WFI02",
+    "optical_element": "F106",
+    "calibration_level": "L2",
+    "observation_start_utc": "2026-11-09T15:27:56",
+    "exposure_time_s": 66.41188,
+    "data_rights": "PUBLIC",
+    "data_uri": "mast:ROMAN/product/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "instrument_name": "WFI",
+    "download": {
+      "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+      "path": "/workspace/romancodex/data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+      "from_cache": true,
+      "size_bytes": 207550136,
+      "sha256": "6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692",
+      "retrieved_utc": "2026-12-26T01:23:08+00:00",
+      "data_uri": "mast:ROMAN/product/r0100601001001003011_0001_wfi02_f106_cal.asdf"
+    }
+  }
+]

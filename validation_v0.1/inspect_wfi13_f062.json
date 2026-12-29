@@ -1,0 +1,152 @@
+{
+  "path": "/workspace/romancodex/data_cache/r0100601001001002001_0001_wfi13_f062_cal.asdf",
+  "filename": "r0100601001001002001_0001_wfi13_f062_cal.asdf",
+  "model_type": "ImageModel",
+  "product_type": "l2",
+  "calibration_level": "L2",
+  "telescope": "ROMAN",
+  "origin": "STSCI/SOC",
+  "program": 1006,
+  "program_title": "CAR-138: WFI photometric and astrometric performance",
+  "observation_id": "0100601001001002001031010001",
+  "visit_id": "0100601001001002001",
+  "instrument": "WFI",
+  "detector": "WFI13",
+  "optical_element": "F062",
+  "exposure_start_time": "2026-11-09 13:33:11.346",
+  "exposure_end_time": "2026-11-09 13:34:20.920",
+  "exposure_time_s": 66.41188,
+  "effective_exposure_time_s": 66.41188,
+  "file_date": "2026-12-05 13:57:45.436",
+  "calibration_software_name": "",
+  "cal_software_version": "1.2.0",
+  "shape": [
+    4088,
+    4088
+  ],
+  "dtype": "float32",
+  "flux_units": "DN/s",
+  "flux_units_reason": "Level 2 image with photom complete and flux step not applied (romancal convention)",
+  "has_err": true,
+  "has_dq": true,
+  "has_wcs": true,
+  "statistics": {
+    "total_pixels": 16711744,
+    "finite_pixels": 16709313,
+    "finite_fraction": 0.9998545334346912,
+    "unmasked_pixels": 16584087,
+    "unmasked_fraction": 0.9923612400955879,
+    "unmasked_definition": "finite and DO_NOT_USE (bit 0) not set",
+    "median": 0.707760751247406,
+    "mad": 0.24332112073898315,
+    "percentiles": {
+      "p01": 0.22429663300514222,
+      "p05": 0.32894404530525206,
+      "p95": 4.826394462585444,
+      "p99": 22.659301147460816
+    }
+  },
+  "dq": {
+    "available": true,
+    "dtype": "uint32",
+    "total_pixels": 16711744,
+    "good_pixels_no_flags": 16184820,
+    "good_fraction": 0.9684698377380602,
+    "flags_present": [
+      {
+        "name": "DO_NOT_USE",
+        "value": 1,
+        "bit": 0,
+        "pixels": 127657,
+        "fraction": 0.00763875990441213
+      },
+      {
+        "name": "SATURATED",
+        "value": 2,
+        "bit": 1,
+        "pixels": 14880,
+        "fraction": 0.0008903918106931269
+      },
+      {
+        "name": "JUMP_DET",
+        "value": 4,
+        "bit": 2,
+        "pixels": 144892,
+        "fraction": 0.008670070580305682
+      },
+      {
+        "name": "GW_AFFECTED_DATA",
+        "value": 16,
+        "bit": 4,
+        "pixels": 134632,
+        "fraction": 0.008056131065674535
+      },
+      {
+        "name": "DEAD",
+        "value": 1024,
+        "bit": 10,
+        "pixels": 1840,
+        "fraction": 0.00011010221315022537
+      },
+      {
+        "name": "HOT",
+        "value": 2048,
+        "bit": 11,
+        "pixels": 32071,
+        "fraction": 0.0019190696075765642
+      },
+      {
+        "name": "WARM",
+        "value": 4096,
+        "bit": 12,
+        "pixels": 63315,
+        "fraction": 0.0037886530573948475
+      },
+      {
+        "name": "LOW_QE",
+        "value": 8192,
+        "bit": 13,
+        "pixels": 19875,
+        "fraction": 0.0011892834165003964
+      },
+      {
+        "name": "TELEGRAPH",
+        "value": 32768,
+        "bit": 15,
+        "pixels": 27351,
+        "fraction": 0.0016366334955825077
+      },
+      {
+        "name": "NO_GAIN_VALUE",
+        "value": 524288,
+        "bit": 19,
+        "pixels": 11925,
+        "fraction": 0.0007135700499002379
+      },
+      {
+        "name": "NO_LIN_CORR",
+        "value": 1048576,
+        "bit": 20,
+        "pixels": 23868,
+        "fraction": 0.0014282171866682495
+      },
+      {
+        "name": "UNRELIABLE_FLAT",
+        "value": 33554432,
+        "bit": 25,
+        "pixels": 1651,
+        "fraction": 9.879280103859896e-05
+      },
+      {
+        "name": "OTHER_BAD_PIXEL",
+        "value": 1073741824,
+        "bit": 30,
+        "pixels": 155599,
+        "fraction": 0.009310757752153216
+      }
+    ],
+    "pixels_with_unknown_bits": 0
+  },
+  "file_size_bytes": 208120615,
+  "sha256": "1355d3f88881d7e7061e925a8260f4d03b027902c1251007915d995c18f63b86"
+}

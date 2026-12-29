@@ -1,0 +1,9 @@
+# Preserve recorded validation artifacts byte for byte so SHA256 checksums
+# remain valid on Windows checkouts with Git's automatic line-ending conversion.
+/validation_v0.1/** -text
+/validation_v0.2/** -text
+
+# Treat scientific and image files as binary.
+*.png binary
+*.fits binary
+*.asdf binary

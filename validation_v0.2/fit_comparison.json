@@ -1,0 +1,427 @@
+{
+  "exports": [
+    {
+      "label": "wfi02_center_40arcsec_v02",
+      "elapsed_s": 1.75,
+      "shape": [
+        372,
+        372
+      ],
+      "clipped": false,
+      "extensions_written": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "VAR_POISSON",
+        "GWCS"
+      ],
+      "sip_degree_requested": "auto",
+      "sip_degree": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.0641357863075018,
+      "fwd_max_mas": 0.20666054680079793,
+      "inv_rms_mas": 0.06153773866765976,
+      "inv_max_mas": 0.19767705886009102,
+      "inv_rms_px": 0.0005718745537077843,
+      "native_gwcs_verify_max_mas": 0.0
+    },
+    {
+      "label": "wfi02_rect_60x30arcsec_v02",
+      "elapsed_s": 1.065,
+      "shape": [
+        284,
+        548
+      ],
+      "clipped": false,
+      "extensions_written": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "VAR_POISSON",
+        "GWCS"
+      ],
+      "sip_degree_requested": 3,
+      "sip_degree": 3,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.056847758083225335,
+      "fwd_max_mas": 0.13518586987037298,
+      "inv_rms_mas": 0.05382013392979157,
+      "inv_max_mas": 0.1321347268727505,
+      "inv_rms_px": 0.0005001543075512432,
+      "native_gwcs_verify_max_mas": 0.0
+    },
+    {
+      "label": "wfi02_corner_300pix_v02",
+      "elapsed_s": 0.995,
+      "shape": [
+        155,
+        155
+      ],
+      "clipped": true,
+      "extensions_written": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "VAR_POISSON",
+        "GWCS"
+      ],
+      "sip_degree_requested": 3,
+      "sip_degree": 3,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.02957914702168858,
+      "fwd_max_mas": 0.06537093092575891,
+      "inv_rms_mas": 0.11989908216150605,
+      "inv_max_mas": 0.25604274066785193,
+      "inv_rms_px": 0.0011217417190571705,
+      "native_gwcs_verify_max_mas": 0.0
+    },
+    {
+      "label": "l3_f158_center_60arcsec_allplanes_v02",
+      "elapsed_s": 2.132,
+      "shape": [
+        1091,
+        1091
+      ],
+      "clipped": false,
+      "extensions_written": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "VAR_POISSON",
+        "VAR_RNOISE",
+        "WEIGHT",
+        "CONTEXT",
+        "GWCS"
+      ],
+      "sip_degree_requested": "auto",
+      "sip_degree": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.031424652795663297,
+      "fwd_max_mas": 0.11018689024085543,
+      "inv_rms_mas": 0.031425569487546094,
+      "inv_max_mas": 0.1101930250023578,
+      "inv_rms_px": 0.0005714785865288728,
+      "native_gwcs_verify_max_mas": 0.0
+    }
+  ],
+  "fit_comparison": [
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "SIP 0 (TAN linear), region",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 3.681745,
+      "fwd_max_mas": 10.688791,
+      "inv_rms_mas": 3.70372,
+      "inv_max_mas": 10.75926,
+      "inv_rms_px": 0.0344189
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "SIP 2, region",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.064136,
+      "fwd_max_mas": 0.206661,
+      "inv_rms_mas": 0.061538,
+      "inv_max_mas": 0.197677,
+      "inv_rms_px": 0.0005719
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "SIP 3, region (default)",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.063672,
+      "fwd_max_mas": 0.140264,
+      "inv_rms_mas": 0.061042,
+      "inv_max_mas": 0.138264,
+      "inv_rms_px": 0.0005673
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "SIP 3, full detector",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "full",
+      "fwd_rms_mas": 1.865038,
+      "fwd_max_mas": 2.416808,
+      "inv_rms_mas": 1.864283,
+      "inv_max_mas": 2.431897,
+      "inv_rms_px": 0.0173249
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "SIP 4, region",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 4,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.063678,
+      "fwd_max_mas": 0.140333,
+      "inv_rms_mas": 0.061048,
+      "inv_max_mas": 0.13836,
+      "inv_rms_px": 0.0005673
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "auto (target 1.0 mas), region",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.064136,
+      "fwd_max_mas": 0.206661,
+      "inv_rms_mas": 0.061538,
+      "inv_max_mas": 0.197677,
+      "inv_rms_px": 0.0005719
+    },
+    {
+      "target": "WFI02 F106 center 40 arcsec",
+      "setting": "auto (target 0.1 mas), region",
+      "shape": [
+        372,
+        372
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.064136,
+      "fwd_max_mas": 0.206661,
+      "inv_rms_mas": 0.061538,
+      "inv_max_mas": 0.197677,
+      "inv_rms_px": 0.0005719
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "SIP 0 (TAN linear), region",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.719744,
+      "fwd_max_mas": 2.081613,
+      "inv_rms_mas": 0.727641,
+      "inv_max_mas": 2.20407,
+      "inv_rms_px": 0.0068076
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "SIP 2, region",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.029707,
+      "fwd_max_mas": 0.059781,
+      "inv_rms_mas": 0.119965,
+      "inv_max_mas": 0.248661,
+      "inv_rms_px": 0.0011224
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "SIP 3, region (default)",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.029579,
+      "fwd_max_mas": 0.065371,
+      "inv_rms_mas": 0.119899,
+      "inv_max_mas": 0.256043,
+      "inv_rms_px": 0.0011217
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "SIP 3, full detector",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "full",
+      "fwd_rms_mas": 10.142511,
+      "fwd_max_mas": 13.874087,
+      "inv_rms_mas": 10.115376,
+      "inv_max_mas": 13.831526,
+      "inv_rms_px": 0.0946366
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "SIP 4, region",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 4,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.029578,
+      "fwd_max_mas": 0.065226,
+      "inv_rms_mas": 0.119899,
+      "inv_max_mas": 0.256168,
+      "inv_rms_px": 0.0011217
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "auto (target 1.0 mas), region",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.719744,
+      "fwd_max_mas": 2.081613,
+      "inv_rms_mas": 0.727641,
+      "inv_max_mas": 2.20407,
+      "inv_rms_px": 0.0068076
+    },
+    {
+      "target": "WFI02 F106 corner 300 pix",
+      "setting": "auto (target 0.1 mas), region",
+      "shape": [
+        155,
+        155
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.029707,
+      "fwd_max_mas": 0.059781,
+      "inv_rms_mas": 0.119965,
+      "inv_max_mas": 0.248661,
+      "inv_rms_px": 0.0011224
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "SIP 0 (TAN linear), region",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.031425,
+      "fwd_max_mas": 0.110187,
+      "inv_rms_mas": 0.031426,
+      "inv_max_mas": 0.110193,
+      "inv_rms_px": 0.0005715
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "SIP 2, region",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 2,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.000229,
+      "fwd_max_mas": 0.000492,
+      "inv_rms_mas": 0.000229,
+      "inv_max_mas": 0.000492,
+      "inv_rms_px": 4.2e-06
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "SIP 3, region (default)",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.000229,
+      "fwd_max_mas": 0.000491,
+      "inv_rms_mas": 0.000229,
+      "inv_max_mas": 0.000491,
+      "inv_rms_px": 4.2e-06
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "SIP 3, full detector",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 3,
+      "fit_region": "full",
+      "fwd_rms_mas": 0.000229,
+      "fwd_max_mas": 0.000491,
+      "inv_rms_mas": 0.000229,
+      "inv_max_mas": 0.000491,
+      "inv_rms_px": 4.2e-06
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "SIP 4, region",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 4,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.000229,
+      "fwd_max_mas": 0.000491,
+      "inv_rms_mas": 0.000229,
+      "inv_max_mas": 0.000491,
+      "inv_rms_px": 4.2e-06
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "auto (target 1.0 mas), region",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.031425,
+      "fwd_max_mas": 0.110187,
+      "inv_rms_mas": 0.031426,
+      "inv_max_mas": 0.110193,
+      "inv_rms_px": 0.0005715
+    },
+    {
+      "target": "L3 F158 center 60 arcsec",
+      "setting": "auto (target 0.1 mas), region",
+      "shape": [
+        1091,
+        1091
+      ],
+      "sip_degree_chosen": 0,
+      "fit_region": "region",
+      "fwd_rms_mas": 0.031425,
+      "fwd_max_mas": 0.110187,
+      "inv_rms_mas": 0.031426,
+      "inv_max_mas": 0.110193,
+      "inv_rms_px": 0.0005715
+    }
+  ]
+}

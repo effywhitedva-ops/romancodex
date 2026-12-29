@@ -1,0 +1,4 @@
+Products found: 1
+r0100601001001003011_0001_wfi02_f106_cal.asdf  program=1006  detector=WFI02  filter=F106  level=L2  start_utc=2026-11-09T15:27:56
+    downloaded: /tmp/rcx_fresh/r0100601001001003011_0001_wfi02_f106_cal.asdf
+    SHA256: 6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692

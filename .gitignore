@@ -1,0 +1,61 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode, test and coverage caches
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Build and packaging artifacts
+/build/
+/dist/
+/src/build/
+*.whl
+
+# Downloaded MAST data: README uses data_cache/, the CLI defaults to mast_cache/
+data_cache/
+mast_cache/
+*.part
+
+# Astronomical binary products are large and reproducible from public MAST data.
+# Their manifests and checksums remain in the validation directories.
+*.asdf
+*.asdf.*
+*.fits
+*.fits.*
+*.fit
+*.fz
+
+# Generated CLI output; validation quicklooks are handled separately below.
+/outputs/
+/romancodex_out/
+
+# Full-detector quicklooks are larger than the ~1 MB limit for included images.
+/validation_v0.1/outputs/wfi02_f106_full_quicklook.png
+/validation_v0.1/outputs/wfi13_f062_full_quicklook.png
+
+# Internal development scratch and the original internal task prompt
+/dev_notes/
+/prompt_v0.1_aetherios.md
+
+# Local secrets and editor/OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~

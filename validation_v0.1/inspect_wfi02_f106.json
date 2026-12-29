@@ -1,0 +1,152 @@
+{
+  "path": "/workspace/romancodex/data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+  "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+  "model_type": "ImageModel",
+  "product_type": "l2",
+  "calibration_level": "L2",
+  "telescope": "ROMAN",
+  "origin": "STSCI/SOC",
+  "program": 1006,
+  "program_title": "CAR-138: WFI photometric and astrometric performance",
+  "observation_id": "0100601001001003011031010001",
+  "visit_id": "0100601001001003011",
+  "instrument": "WFI",
+  "detector": "WFI02",
+  "optical_element": "F106",
+  "exposure_start_time": "2026-11-09 15:27:56.863",
+  "exposure_end_time": "2026-11-09 15:29:06.437",
+  "exposure_time_s": 66.41188,
+  "effective_exposure_time_s": 66.41188,
+  "file_date": "2026-12-06 09:38:43.695",
+  "calibration_software_name": "",
+  "cal_software_version": "1.2.0",
+  "shape": [
+    4088,
+    4088
+  ],
+  "dtype": "float32",
+  "flux_units": "DN/s",
+  "flux_units_reason": "Level 2 image with photom complete and flux step not applied (romancal convention)",
+  "has_err": true,
+  "has_dq": true,
+  "has_wcs": true,
+  "statistics": {
+    "total_pixels": 16711744,
+    "finite_pixels": 16709000,
+    "finite_fraction": 0.9998358040908238,
+    "unmasked_pixels": 16610891,
+    "unmasked_fraction": 0.9939651421180219,
+    "unmasked_definition": "finite and DO_NOT_USE (bit 0) not set",
+    "median": 0.7293387353420258,
+    "mad": 0.2579752504825592,
+    "percentiles": {
+      "p01": 0.2620828083157539,
+      "p05": 0.358189283311367,
+      "p95": 4.986281514167783,
+      "p99": 23.20168531417846
+    }
+  },
+  "dq": {
+    "available": true,
+    "dtype": "uint32",
+    "total_pixels": 16711744,
+    "good_pixels_no_flags": 16309077,
+    "good_fraction": 0.9759051479007816,
+    "flags_present": [
+      {
+        "name": "DO_NOT_USE",
+        "value": 1,
+        "bit": 0,
+        "pixels": 100853,
+        "fraction": 0.006034857881978087
+      },
+      {
+        "name": "SATURATED",
+        "value": 2,
+        "bit": 1,
+        "pixels": 15377,
+        "fraction": 0.000920131375875552
+      },
+      {
+        "name": "JUMP_DET",
+        "value": 4,
+        "bit": 2,
+        "pixels": 74086,
+        "fraction": 0.004433169871438911
+      },
+      {
+        "name": "GW_AFFECTED_DATA",
+        "value": 16,
+        "bit": 4,
+        "pixels": 130560,
+        "fraction": 0.007812470080920339
+      },
+      {
+        "name": "DEAD",
+        "value": 1024,
+        "bit": 10,
+        "pixels": 3069,
+        "fraction": 0.00018364331095545745
+      },
+      {
+        "name": "HOT",
+        "value": 2048,
+        "bit": 11,
+        "pixels": 16021,
+        "fraction": 0.0009586671504781308
+      },
+      {
+        "name": "WARM",
+        "value": 4096,
+        "bit": 12,
+        "pixels": 26171,
+        "fraction": 0.0015660244675839937
+      },
+      {
+        "name": "LOW_QE",
+        "value": 8192,
+        "bit": 13,
+        "pixels": 16787,
+        "fraction": 0.0010045031805178443
+      },
+      {
+        "name": "TELEGRAPH",
+        "value": 32768,
+        "bit": 15,
+        "pixels": 27431,
+        "fraction": 0.0016414205483281698
+      },
+      {
+        "name": "NO_GAIN_VALUE",
+        "value": 524288,
+        "bit": 19,
+        "pixels": 7556,
+        "fraction": 0.00045213713182777333
+      },
+      {
+        "name": "NO_LIN_CORR",
+        "value": 1048576,
+        "bit": 20,
+        "pixels": 19777,
+        "fraction": 0.0011834192768869604
+      },
+      {
+        "name": "UNRELIABLE_FLAT",
+        "value": 33554432,
+        "bit": 25,
+        "pixels": 1268,
+        "fraction": 7.587478601874227e-05
+      },
+      {
+        "name": "OTHER_BAD_PIXEL",
+        "value": 1073741824,
+        "bit": 30,
+        "pixels": 135888,
+        "fraction": 0.008131287793781427
+      }
+    ],
+    "pixels_with_unknown_bits": 0
+  },
+  "file_size_bytes": 207550136,
+  "sha256": "6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692"
+}

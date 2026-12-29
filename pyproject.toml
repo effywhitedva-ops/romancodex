@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romancodex"
+version = "0.2.0"
+description = "Utilities for real Nancy Grace Roman Space Telescope WFI ASDF products from the public MAST archive"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Effy Viridis" }]
+dependencies = [
+  "numpy",
+  "astropy",
+  "asdf",
+  "gwcs",
+  "roman_datamodels",
+  "astroquery",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+romancodex = "romancodex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Required keywords longer than 8 characters (GWCS_RMS_MAS, GWCS_MAX_MAS,
+# GWCS_MED_MAS, GWCS_INV_RMS, GWCS_INV_MAX, GWCS_INV_MED, GWCS_INV_RMS_PX,
+# GWCS_INV_MAX_PX) are stored by astropy as HIERARCH cards. That warning is
+# expected and does not indicate a problem with the FITS files.
+filterwarnings = [
+  "ignore:Keyword name 'GWCS_.*' is greater than 8 characters:astropy.io.fits.verify.VerifyWarning",
+]

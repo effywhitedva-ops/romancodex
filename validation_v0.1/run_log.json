@@ -1,0 +1,44 @@
+[
+  {
+    "cmd": "romancodex --lang en cutout data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf --ra 80.13759925613178 --dec -69.41269493745192 --size-arcsec 40 --outdir validation_v0.1/outputs --prefix wfi02_f106_cutout_center_40arcsec",
+    "seconds": 3.138,
+    "returncode": 0,
+    "stdout": "Wrote validation_v0.1/outputs/wfi02_f106_cutout_center_40arcsec.fits\nWrote validation_v0.1/outputs/wfi02_f106_cutout_center_40arcsec_quicklook.png\nWrote validation_v0.1/outputs/wfi02_f106_cutout_center_40arcsec_provenance.json\nGWCS to FITS TAN-SIP residual: RMS 0.0637 mas, max 0.1403 mas\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  },
+  {
+    "cmd": "romancodex --lang en export data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf --outdir validation_v0.1/outputs --prefix wfi02_f106_full",
+    "seconds": 6.303,
+    "returncode": 0,
+    "stdout": "Wrote validation_v0.1/outputs/wfi02_f106_full.fits\nWrote validation_v0.1/outputs/wfi02_f106_full_quicklook.png\nWrote validation_v0.1/outputs/wfi02_f106_full_provenance.json\nGWCS to FITS TAN-SIP residual: RMS 3.0232 mas, max 12.1260 mas\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  },
+  {
+    "cmd": "romancodex --lang es cutout data_cache/r0100601001001002001_0001_wfi13_f062_cal.asdf --ra 80.564958803289 --dec -69.64264877096112 --size-arcsec 40 --outdir validation_v0.1/outputs --prefix wfi13_f062_cutout_center_40arcsec",
+    "seconds": 2.92,
+    "returncode": 0,
+    "stdout": "Escrito validation_v0.1/outputs/wfi13_f062_cutout_center_40arcsec.fits\nEscrito validation_v0.1/outputs/wfi13_f062_cutout_center_40arcsec_quicklook.png\nEscrito validation_v0.1/outputs/wfi13_f062_cutout_center_40arcsec_provenance.json\nResidual GWCS a FITS TAN-SIP: RMS 0.0664 mas, máx 0.1510 mas\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  },
+  {
+    "cmd": "romancodex --lang es export data_cache/r0100601001001002001_0001_wfi13_f062_cal.asdf --outdir validation_v0.1/outputs --prefix wfi13_f062_full",
+    "seconds": 5.877,
+    "returncode": 0,
+    "stdout": "Escrito validation_v0.1/outputs/wfi13_f062_full.fits\nEscrito validation_v0.1/outputs/wfi13_f062_full_quicklook.png\nEscrito validation_v0.1/outputs/wfi13_f062_full_provenance.json\nResidual GWCS a FITS TAN-SIP: RMS 2.2863 mas, máx 6.5787 mas\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  },
+  {
+    "cmd": "romancodex --lang en cutout data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf --ra 79.99266977308889 --dec -69.48219423018895 --size-pix 300 --outdir validation_v0.1/outputs --prefix wfi02_f106_cutout_corner_300pix",
+    "seconds": 2.94,
+    "returncode": 0,
+    "stdout": "Wrote validation_v0.1/outputs/wfi02_f106_cutout_corner_300pix.fits\nWrote validation_v0.1/outputs/wfi02_f106_cutout_corner_300pix_quicklook.png\nWrote validation_v0.1/outputs/wfi02_f106_cutout_corner_300pix_provenance.json\nGWCS to FITS TAN-SIP residual: RMS 0.0294 mas, max 0.0649 mas\nNote: the cutout was trimmed at image edge(s): left, bottom\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  },
+  {
+    "cmd": "romancodex --lang es cutout data_cache/r0100601001001002001_0001_wfi13_f062_cal.asdf --ra 80.564958803289 --dec -69.64264877096112 --size-pix 500 --stretch arcsinh --outdir validation_v0.1/outputs --prefix wfi13_f062_cutout_500pix_arcsinh",
+    "seconds": 3.023,
+    "returncode": 0,
+    "stdout": "Escrito validation_v0.1/outputs/wfi13_f062_cutout_500pix_arcsinh.fits\nEscrito validation_v0.1/outputs/wfi13_f062_cutout_500pix_arcsinh_quicklook.png\nEscrito validation_v0.1/outputs/wfi13_f062_cutout_500pix_arcsinh_provenance.json\nResidual GWCS a FITS TAN-SIP: RMS 0.0905 mas, máx 0.2064 mas\n",
+    "stderr": "WARNING: VerifyWarning: Keyword name 'GWCS_RMS_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MAX_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\nWARNING: VerifyWarning: Keyword name 'GWCS_MED_MAS' is greater than 8 characters or contains characters not allowed by the FITS standard; a HIERARCH card will be created. [astropy.io.fits.card]\n"
+  }
+]

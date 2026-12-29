@@ -1,0 +1,140 @@
+{
+  "romancodex_version": "0.1.0",
+  "created_utc": "2026-12-26T01:25:49+00:00",
+  "author": "Effy Viridis",
+  "ai_collaboration": "Architecture, implementation, and validation on Linux with Shoggothsito (Grok Bot).",
+  "input": {
+    "path": "/workspace/roman_capture/data/r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "filename": "r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "sha256": "0c928db3129ed78c4d64bdf454a070604d75076d71042580c1d72ed1799937c9",
+    "size_bytes": 499141679
+  },
+  "metadata": {
+    "path": "/workspace/roman_capture/data/r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "filename": "r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "model_type": "MosaicModel",
+    "product_type": "p_visit_coadd",
+    "calibration_level": "L3",
+    "telescope": "ROMAN",
+    "origin": "STSCI/SOC",
+    "program": 1083,
+    "program_title": "CAR-916.5: Orion Nebula/Trapezium Cluster",
+    "observation_id": null,
+    "visit_id": null,
+    "instrument": "WFI",
+    "detector": null,
+    "optical_element": "F158",
+    "exposure_start_time": null,
+    "exposure_end_time": null,
+    "exposure_time_s": null,
+    "effective_exposure_time_s": null,
+    "file_date": "2026-10-08 18:36:51.816",
+    "calibration_software_name": "RomanCAL",
+    "cal_software_version": "1.0.2",
+    "shape": [
+      5000,
+      5000
+    ],
+    "dtype": "float32",
+    "flux_units": "MJy/sr",
+    "flux_units_reason": "flux calibration step complete or Level 3 mosaic (romancal convention)",
+    "has_err": true,
+    "has_dq": false,
+    "has_wcs": true
+  },
+  "parameters": {
+    "ra_deg": 83.81343091345195,
+    "dec_deg": -5.373073552018101,
+    "size_arcsec": 60.0,
+    "size_pix": null,
+    "sip_degree": 3,
+    "rms_threshold_mas": 50.0,
+    "on_exceed": "warn",
+    "stretch": "zscale",
+    "lang": "en"
+  },
+  "region": {
+    "x0": 1955,
+    "x1": 3046,
+    "y0": 1954,
+    "y1": 3045,
+    "shape": [
+      1091,
+      1091
+    ],
+    "clipped": false,
+    "clipped_edges": [],
+    "requested": {
+      "mode": "window",
+      "center_pixel_xy": [
+        2500.000000000182,
+        2499.9999999999054
+      ],
+      "size_pix": 1091,
+      "x0": 1955,
+      "x1": 3046,
+      "y0": 1954,
+      "y1": 3045
+    },
+    "pixel_convention": "0-based, half-open bounds [x0, x1) x [y0, y1)"
+  },
+  "geometry": {
+    "center_ra_deg": 83.81343091345195,
+    "center_dec_deg": -5.373073552018101,
+    "center_pixel_xy_0based": [
+      2500.000000000182,
+      2499.9999999999054
+    ],
+    "local_pixel_scale_arcsec": 0.05498993339408036,
+    "size_arcsec": 60.0,
+    "size_pix": null
+  },
+  "gwcs_to_fits": {
+    "method": "TAN projection with SIP distortion fitted to native GWCS samples",
+    "sip_degree": 3,
+    "gwcs_rms_mas": 0.0002287773936662792,
+    "gwcs_max_mas": 0.000491113225022603,
+    "gwcs_median_mas": 0.00019957967285491243,
+    "n_fit_points": 900,
+    "n_eval_points": 3721,
+    "rms_threshold_mas": 50.0,
+    "exceeds_threshold": false,
+    "residual_definition": "angular separation on the sky between gwcs.pixel_to_world and fits_wcs.pixel_to_world at the same pixel, evaluated on a grid offset from the fit grid"
+  },
+  "threshold_warning": null,
+  "quicklook": {
+    "stretch": "ZScale",
+    "vmin": 53.812042236328125,
+    "vmax": 254.04425836778336,
+    "scale_bar_arcsec": 10.0
+  },
+  "outputs": {
+    "l3_1083_f158_cutout_60arcsec.fits": {
+      "sha256": "aacae2d2c2935913df66f0983ed7c6dbbc874877f3904475faeeef146f6ecd33",
+      "size_bytes": 9541440
+    },
+    "l3_1083_f158_cutout_60arcsec_quicklook.png": {
+      "sha256": "6d0262330fff0c40509760906bb34eed367f80356cfc4004653ce4a464859cfe",
+      "size_bytes": 509153
+    }
+  },
+  "package_versions": {
+    "roman_datamodels": "1.2.0",
+    "asdf": "6.0.0",
+    "astropy": "8.0.3",
+    "gwcs": "1.0.4",
+    "numpy": "2.5.5",
+    "astroquery": "0.4.12",
+    "python": "3.13.5"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.12.115+",
+    "machine": "x86_64"
+  },
+  "extensions_written": [
+    "PRIMARY",
+    "SCI",
+    "ERR"
+  ]
+}

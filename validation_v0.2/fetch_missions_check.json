@@ -1,0 +1,40 @@
+[
+  {
+    "obs_id": "r0100601001001003011_0001_wfi02_f106",
+    "obsid": "13674435",
+    "program": "1006",
+    "detector": "WFI02",
+    "optical_element": "F106",
+    "calibration_level": "L2",
+    "observation_start_utc": "2026-11-09T15:27:56",
+    "exposure_time_s": 66.41188,
+    "data_rights": "PUBLIC",
+    "data_uri": "mast:ROMAN/product/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "instrument_name": "WFI",
+    "mast_size_bytes": 207550136,
+    "mast_checksum_metadata": "not provided",
+    "cal_software_version": "1.2.0",
+    "backend_used": "missions",
+    "download": {
+      "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+      "path": "/workspace/romancodex/data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+      "from_cache": true,
+      "size_bytes": 207550136,
+      "sha256": "6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692",
+      "retrieved_utc": "2026-12-27T17:58:58+00:00",
+      "data_uri": "mast:ROMAN/product/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+      "integrity": {
+        "local_sha256": "6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692",
+        "local_md5": "05ece7fe1301787d7ea3ce0cb74b9790",
+        "mast_metadata_checksum": "not provided",
+        "mast_sha256": "not provided",
+        "mast_expected_size_bytes": 207550136,
+        "size_match": true,
+        "http_etag": "\"05ece7fe1301787d7ea3ce0cb74b9790\"",
+        "http_etag_md5_match": true,
+        "status": "verified_size_and_etag_md5"
+      }
+    }
+  }
+]

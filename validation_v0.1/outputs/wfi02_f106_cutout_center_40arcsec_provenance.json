@@ -1,0 +1,141 @@
+{
+  "romancodex_version": "0.1.0",
+  "created_utc": "2026-12-26T01:23:48+00:00",
+  "author": "Effy Viridis",
+  "ai_collaboration": "Architecture, implementation, and validation on Linux with Shoggothsito (Grok Bot).",
+  "input": {
+    "path": "/workspace/romancodex/data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "sha256": "6c894a947598e2f8525cc28505fc7ca4b575ef61d38b52b45bdf2714ab808692",
+    "size_bytes": 207550136
+  },
+  "metadata": {
+    "path": "/workspace/romancodex/data_cache/r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "filename": "r0100601001001003011_0001_wfi02_f106_cal.asdf",
+    "model_type": "ImageModel",
+    "product_type": "l2",
+    "calibration_level": "L2",
+    "telescope": "ROMAN",
+    "origin": "STSCI/SOC",
+    "program": 1006,
+    "program_title": "CAR-138: WFI photometric and astrometric performance",
+    "observation_id": "0100601001001003011031010001",
+    "visit_id": "0100601001001003011",
+    "instrument": "WFI",
+    "detector": "WFI02",
+    "optical_element": "F106",
+    "exposure_start_time": "2026-11-09 15:27:56.863",
+    "exposure_end_time": "2026-11-09 15:29:06.437",
+    "exposure_time_s": 66.41188,
+    "effective_exposure_time_s": 66.41188,
+    "file_date": "2026-12-06 09:38:43.695",
+    "calibration_software_name": "",
+    "cal_software_version": "1.2.0",
+    "shape": [
+      4088,
+      4088
+    ],
+    "dtype": "float32",
+    "flux_units": "DN/s",
+    "flux_units_reason": "Level 2 image with photom complete and flux step not applied (romancal convention)",
+    "has_err": true,
+    "has_dq": true,
+    "has_wcs": true
+  },
+  "parameters": {
+    "ra_deg": 80.13759925613178,
+    "dec_deg": -69.41269493745192,
+    "size_arcsec": 40.0,
+    "size_pix": null,
+    "sip_degree": 3,
+    "rms_threshold_mas": 50.0,
+    "on_exceed": "warn",
+    "stretch": "zscale",
+    "lang": "en"
+  },
+  "region": {
+    "x0": 1858,
+    "x1": 2230,
+    "y0": 1858,
+    "y1": 2230,
+    "shape": [
+      372,
+      372
+    ],
+    "clipped": false,
+    "clipped_edges": [],
+    "requested": {
+      "mode": "window",
+      "center_pixel_xy": [
+        2043.9999998575515,
+        2043.9999998321794
+      ],
+      "size_pix": 372,
+      "x0": 1858,
+      "x1": 2230,
+      "y0": 1858,
+      "y1": 2230
+    },
+    "pixel_convention": "0-based, half-open bounds [x0, x1) x [y0, y1)"
+  },
+  "geometry": {
+    "center_ra_deg": 80.13759925613178,
+    "center_dec_deg": -69.41269493745192,
+    "center_pixel_xy_0based": [
+      2043.9999998575515,
+      2043.9999998321794
+    ],
+    "local_pixel_scale_arcsec": 0.10760721636770532,
+    "size_arcsec": 40.0,
+    "size_pix": null
+  },
+  "gwcs_to_fits": {
+    "method": "TAN projection with SIP distortion fitted to native GWCS samples",
+    "sip_degree": 3,
+    "gwcs_rms_mas": 0.06367212065981392,
+    "gwcs_max_mas": 0.14026368779962053,
+    "gwcs_median_mas": 0.05169662106519977,
+    "n_fit_points": 900,
+    "n_eval_points": 3721,
+    "rms_threshold_mas": 50.0,
+    "exceeds_threshold": false,
+    "residual_definition": "angular separation on the sky between gwcs.pixel_to_world and fits_wcs.pixel_to_world at the same pixel, evaluated on a grid offset from the fit grid"
+  },
+  "threshold_warning": null,
+  "quicklook": {
+    "stretch": "ZScale",
+    "vmin": 0.1748266965150833,
+    "vmax": 3.9302422840796774,
+    "scale_bar_arcsec": 10.0
+  },
+  "outputs": {
+    "wfi02_f106_cutout_center_40arcsec.fits": {
+      "sha256": "56187b3b8985a3408c271aa91fde5f5d18325427d613313e089e930d9f0ff47d",
+      "size_bytes": 1687680
+    },
+    "wfi02_f106_cutout_center_40arcsec_quicklook.png": {
+      "sha256": "f2e5b9e410e834ba8551fbf28dea3c5e97b99d160dd21b6537b053cc0bb19956",
+      "size_bytes": 346549
+    }
+  },
+  "package_versions": {
+    "roman_datamodels": "1.2.0",
+    "asdf": "6.0.0",
+    "astropy": "8.0.3",
+    "gwcs": "1.0.4",
+    "numpy": "2.5.5",
+    "astroquery": "0.4.12",
+    "python": "3.13.5"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.12.115+",
+    "machine": "x86_64"
+  },
+  "extensions_written": [
+    "PRIMARY",
+    "SCI",
+    "ERR",
+    "DQ"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "manifest_version": "0.2",
+  "romancodex_version": "0.2.0",
+  "created_utc": "2026-12-27T17:59:05+00:00",
+  "author": "Effy Viridis (Independent Researcher, El Salvador, ORCID 0009-0004-5620-5352)",
+  "ai_collaboration": "Architecture, implementation, and validation on Linux with Shoggothsito (Grok Bot).",
+  "input": {
+    "path": "/workspace/roman_capture/data/r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "filename": "r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "sha256": "0c928db3129ed78c4d64bdf454a070604d75076d71042580c1d72ed1799937c9",
+    "size_bytes": 499141679
+  },
+  "metadata": {
+    "path": "/workspace/roman_capture/data/r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "filename": "r01083_p_v03005001004007_083m06x57y60_f158_coadd.asdf",
+    "model_type": "MosaicModel",
+    "product_type": "p_visit_coadd",
+    "calibration_level": "L3",
+    "telescope": "ROMAN",
+    "origin": "STSCI/SOC",
+    "program": 1083,
+    "program_title": "CAR-916.5: Orion Nebula/Trapezium Cluster",
+    "observation_id": null,
+    "visit_id": null,
+    "instrument": "WFI",
+    "detector": null,
+    "optical_element": "F158",
+    "exposure_start_time": null,
+    "exposure_end_time": null,
+    "exposure_time_s": null,
+    "effective_exposure_time_s": null,
+    "file_date": "2026-10-08 18:36:51.816",
+    "calibration_software_name": "RomanCAL",
+    "cal_software_version": "1.0.2",
+    "shape": [
+      5000,
+      5000
+    ],
+    "dtype": "float32",
+    "flux_units": "MJy/sr",
+    "flux_units_reason": "flux calibration step complete or Level 3 mosaic (romancal convention)",
+    "has_err": true,
+    "has_dq": false,
+    "has_wcs": true
+  },
+  "parameters": {
+    "ra_deg": 83.81343091345195,
+    "dec_deg": -5.373073552018101,
+    "size_arcsec": 60.0,
+    "size_pix": null,
+    "width_arcsec": null,
+    "height_arcsec": null,
+    "width_pix": null,
+    "height_pix": null,
+    "sip_degree": "auto",
+    "target_rms_mas": 1.0,
+    "fit_grid": 30,
+    "eval_grid": 61,
+    "eval_offset": 0.5,
+    "fit_region": "region",
+    "rms_threshold_mas": 50.0,
+    "inv_rms_threshold_mas": null,
+    "on_exceed": "warn",
+    "stretch": "zscale",
+    "planes": "all",
+    "embed_gwcs": true,
+    "write_asdf": true,
+    "fetch_backend": null,
+    "lang": "en"
+  },
+  "region": {
+    "x0": 1955,
+    "x1": 3046,
+    "y0": 1954,
+    "y1": 3045,
+    "shape": [
+      1091,
+      1091
+    ],
+    "clipped": false,
+    "clipped_edges": [],
+    "requested": {
+      "mode": "window",
+      "center_pixel_xy": [
+        2500.000000000182,
+        2499.9999999999054
+      ],
+      "width_pix": 1091,
+      "height_pix": 1091,
+      "x0": 1955,
+      "x1": 3046,
+      "y0": 1954,
+      "y1": 3045,
+      "size_pix": 1091
+    },
+    "pixel_convention": "0-based, half-open bounds [x0, x1) x [y0, y1)"
+  },
+  "geometry": {
+    "center_ra_deg": 83.81343091345195,
+    "center_dec_deg": -5.373073552018101,
+    "center_pixel_xy_0based": [
+      2500.000000000182,
+      2499.9999999999054
+    ],
+    "local_pixel_scale_arcsec": 0.05498993339408036,
+    "local_pixel_scale_xy_arcsec": [
+      0.05498878493872927,
+      0.05499108184943146
+    ],
+    "size_arcsec": 60.0,
+    "size_pix": null,
+    "width_arcsec": null,
+    "height_arcsec": null,
+    "width_pix": null,
+    "height_pix": null
+  },
+  "planes": {
+    "requested": [
+      "sci",
+      "err",
+      "dq",
+      "var_poisson",
+      "var_rnoise",
+      "var_flat",
+      "weight",
+      "context"
+    ],
+    "available_in_input": [
+      "sci",
+      "err",
+      "var_poisson",
+      "var_rnoise",
+      "weight",
+      "context"
+    ],
+    "written": [
+      "SCI",
+      "ERR",
+      "VAR_POISSON",
+      "VAR_RNOISE",
+      "WEIGHT",
+      "CONTEXT"
+    ]
+  },
+  "gwcs_to_fits": {
+    "method": "TAN projection with SIP distortion fitted to native GWCS samples",
+    "sip_degree_requested": "auto",
+    "sip_degree": 0,
+    "fit_region": "region",
+    "fit_grid": 30,
+    "eval_grid": 61,
+    "eval_offset": 0.5,
+    "gwcs_rms_mas": 0.031424652795663297,
+    "gwcs_max_mas": 0.11018689024085543,
+    "gwcs_median_mas": 0.024180848868028973,
+    "gwcs_inv_rms_px": 0.0005714785865288728,
+    "gwcs_inv_max_px": 0.0020038763083878005,
+    "gwcs_inv_median_px": 0.0004397579428384102,
+    "gwcs_inv_rms_mas": 0.031425569487546094,
+    "gwcs_inv_max_mas": 0.1101930250023578,
+    "gwcs_inv_median_mas": 0.024182260046362338,
+    "n_fit_points": 900,
+    "n_eval_points": 3721,
+    "n_inv_eval_points": 3721,
+    "rms_threshold_mas": 50.0,
+    "exceeds_threshold": false,
+    "inv_rms_threshold_mas": null,
+    "exceeds_inv_threshold": false,
+    "residual_definition": "forward: angular separation on the sky between gwcs.pixel_to_world and fits_wcs.pixel_to_world at the same pixel on an offset validation grid; inverse: Euclidean pixel separation between fits_wcs.world_to_pixel and gwcs.world_to_pixel at the same sky positions, converted to mas with the local GWCS pixel scale",
+    "auto_target_rms_mas": 1.0,
+    "auto_candidates": [
+      {
+        "sip_degree": 0,
+        "gwcs_rms_mas": 0.031424652795663297,
+        "gwcs_max_mas": 0.11018689024085543,
+        "gwcs_inv_rms_mas": 0.031425569487546094,
+        "gwcs_inv_rms_px": 0.0005714785865288728
+      }
+    ]
+  },
+  "native_gwcs": {
+    "embedded_in_fits": true,
+    "asdf_written": true,
+    "verify_rms_mas": 0.0,
+    "verify_max_mas": 0.0,
+    "n_verify_points": 225
+  },
+  "threshold_warning": null,
+  "quicklook": {
+    "stretch": "ZScale",
+    "vmin": 53.812042236328125,
+    "vmax": 254.04425836778336,
+    "scale_bar_arcsec": 10.0
+  },
+  "outputs": {
+    "l3_f158_center_60arcsec_allplanes_v02.fits": {
+      "sha256": "50e91bcbc1ca0a85727c837dca2ac3394569e787feeed932b9db9aec63e0debb",
+      "size_bytes": 28612800
+    },
+    "l3_f158_center_60arcsec_allplanes_v02_quicklook.png": {
+      "sha256": "37a07f4095f930ace6bd71194c9cbd5de60e6532afc8498898f1ecaebbb8533c",
+      "size_bytes": 513581
+    },
+    "l3_f158_center_60arcsec_allplanes_v02.asdf": {
+      "sha256": "90623d39447de97cce31a85c75e77c93c8013a866b8558394bb31cac251580bb",
+      "size_bytes": 28574993
+    }
+  },
+  "package_versions": {
+    "romancodex": "0.2.0",
+    "roman_datamodels": "1.2.0",
+    "asdf": "6.0.0",
+    "astropy": "8.0.3",
+    "gwcs": "1.0.4",
+    "numpy": "2.5.5",
+    "astroquery": "0.4.12",
+    "matplotlib": "3.11.2",
+    "python": "3.13.5"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.12.115+",
+    "machine": "x86_64"
+  },
+  "extensions_written": [
+    "PRIMARY",
+    "SCI",
+    "ERR",
+    "VAR_POISSON",
+    "VAR_RNOISE",
+    "WEIGHT",
+    "CONTEXT",
+    "GWCS"
+  ]
+}

@@ -1,0 +1,8 @@
+numpy
+astropy
+asdf
+gwcs
+roman_datamodels
+astroquery
+matplotlib
+pytest
