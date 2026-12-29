@@ -15,6 +15,7 @@ exit code 2, without a traceback.
 from __future__ import annotations
 
 import argparse
+import codecs
 import json
 import sys
 from typing import Any
@@ -306,6 +307,36 @@ def _run_export(args, lang: str) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     """Entry point. Returns a process exit code."""
+    # Windows pipes and redirected files default to a legacy code page such as
+    # cp1252, which garbles Spanish accents and cannot encode every character.
+    # Switch streams to UTF-8 before parsing arguments so that help messages,
+    # argument errors, results and localized errors all use the same encoding.
+    for stream in (sys.stdout, sys.stderr):
+        # Text captures (io.StringIO) lack reconfigure(), and a windowed
+        # Windows process may have no stdout or stderr at all (None).
+        reconfigure = getattr(stream, "reconfigure", None)
+        if not callable(reconfigure):
+            continue
+        try:
+            # On Linux and other non-Windows systems, leave streams that are
+            # already UTF-8 untouched, preserving their default error handlers
+            # (surrogateescape for stdout, backslashreplace for stderr).
+            if sys.platform != "win32":
+                try:
+                    current = codecs.lookup(getattr(stream, "encoding", None) or "").name
+                except LookupError:
+                    # Unknown encoding: treat it as needing conversion to UTF-8.
+                    current = None
+                if current == "utf-8":
+                    continue
+            # Replace any unencodable character (for example a lone surrogate)
+            # instead of aborting the command with UnicodeEncodeError.
+            reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, OSError, ValueError):
+            # A closed, detached or otherwise non-reconfigurable stream should
+            # not prevent the requested command from running.
+            continue
+
     parser = build_parser()
     args = parser.parse_args(argv)
     lang = getattr(args, "lang", "en")

@@ -35,7 +35,7 @@ import time
 from typing import Any
 
 from .asdf_io import looks_like_asdf, md5_and_sha256_file, sha256_file
-from .errors import RomancodexError
+from .errors import DestinationFileInUseError, RomancodexError
 
 # MAST calibration levels for Roman: 2 = calibrated exposure (_cal.asdf),
 # 3 = combined product such as a coadd (_coadd.asdf).
@@ -101,6 +101,10 @@ def _retry(func, attempts: int = 4, delay: float = 3.0):
     for attempt in range(attempts):
         try:
             return func()
+        except DestinationFileInUseError:
+            # Local file locks are not network failures and were already
+            # retried. Propagate the clear error without downloading again.
+            raise
         except Exception as exc:  # network errors of several types
             last = exc
             if attempt < attempts - 1:
@@ -422,6 +426,44 @@ def search_products(
         )
 
 
+def _replace_download(tmp_path: str, path: str, attempts: int = 3, delay: float = 0.2) -> None:
+    """Move a completed download into the cache, retrying brief file locks.
+
+    Windows raises PermissionError when another program (a viewer, antivirus
+    scanner or indexer) has the destination open. Such locks are often short,
+    so a few quick retries usually succeed. If every attempt fails, remove the
+    temporary file, leave the existing destination untouched and raise a clear
+    error.
+    """
+    for attempt in range(1, attempts + 1):
+        try:
+            # os.replace swaps the file in one step when the system allows it.
+            os.replace(tmp_path, path)
+            return
+        except PermissionError as exc:
+            if attempt < attempts:
+                # Wait a little before trying the rename again; the downloaded
+                # bytes stay in tmp_path, so no new download is needed.
+                time.sleep(delay)
+                continue
+            # Final failure: discard the temporary download.
+            try:
+                os.remove(tmp_path)
+            except FileNotFoundError:
+                # Already removed; nothing else to clean up.
+                pass
+            except OSError:
+                # Do not hide the main error if cleanup also fails. A leftover
+                # .part file is never treated as a cached product and is
+                # overwritten by the next download of the same file.
+                pass
+            raise DestinationFileInUseError(
+                "destination_in_use",
+                path=path,
+                reason=str(exc),
+            ) from exc
+
+
 def _parse_md5_etag(etag: str | None) -> str | None:
     """Extract a 32-hex MD5 string from an HTTP ETag, or return None if opaque/multipart."""
     if not etag:
@@ -473,7 +515,9 @@ def download_product(
                     if not block:
                         break
                     out.write(block)
-            os.replace(tmp_path, path)
+            # The temporary file is closed here, which Windows requires before
+            # renaming it. Retry briefly if the destination is locked.
+            _replace_download(tmp_path, path)
 
         _retry(_do_download)
         if not looks_like_asdf(path):

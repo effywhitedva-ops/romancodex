@@ -198,7 +198,18 @@ def test_edge_cutout_is_clipped(real_wfi02_f106, tmp_path):
 def _cli(args, lang_first=True):
     """Run the CLI in a subprocess and capture output."""
     cmd = [sys.executable, "-m", "romancodex", *args]
-    return subprocess.run(cmd, capture_output=True, text=True, cwd=os.getcwd())
+    # Decode the CLI output as UTF-8 regardless of the local Windows code page,
+    # and start the child process in UTF-8 mode while keeping the rest of the
+    # environment (for example ROMANCODEX_DATA) unchanged.
+    return subprocess.run(
+        cmd,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        env={**os.environ, "PYTHONUTF8": "1"},
+        cwd=os.getcwd(),
+    )
 
 
 def test_cli_inspect_both_languages(real_wfi02_f106):

@@ -18,6 +18,12 @@ All notable changes to romancodex are documented in this file.
 * Updated `README.md` and `README.es.md` with honest positioning crediting `astrocut`, `astroquery`, `gwcs`, and `roman_datamodels`, and documenting fitting trade-offs.
 * Quicklook PNG titles now display SIP degree, fit region, and both forward and inverse RMS residuals, with aspect ratio adapted for rectangular cutouts.
 
+### Windows compatibility
+* The CLI now writes UTF-8 output on Windows, preserving Spanish accents and other non-ASCII characters even when the default code page is cp1252.
+* CLI tests capture subprocess output as UTF-8, independent of the local code page.
+* `fetch` retries saving a downloaded file up to three times if Windows or another system denies the replacement, and reports a clear bilingual error while removing the temporary file if all attempts fail.
+* Added Windows instructions and links between the English and Spanish README files.
+
 ## [0.1.0] - 2026-12-25
 
 * Initial release with `fetch` (via `Observations`), `inspect`, `cutout` (square), and `export` to multi-extension FITS (`SCI`, `ERR`, `DQ`), quicklook PNG, and JSON provenance manifest, validated on real public MAST WFI02 F106 and WFI13 F062 L2 products.

@@ -1,5 +1,7 @@
 # romancodex
 
+[English](README.md) | **Español**
+
 Utilidades abiertas en Python y línea de comandos (licencia MIT) para trabajar con productos `.asdf` reales del Wide Field Instrument (WFI) del Nancy Grace Roman Space Telescope, descargados del archivo público MAST.
 
 **Autora:** Effy Viridis (Independent Researcher, El Salvador, ORCID [0009-0004-5620-5352](https://orcid.org/0009-0004-5620-5352))
@@ -62,6 +64,32 @@ python -m venv venv
 pip install -r requirements.txt
 pip install -e .
 ```
+
+### Windows
+
+En PowerShell, crea y activa el entorno virtual de esta manera y luego instala el paquete con las dependencias de prueba:
+
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+$env:PYTHONUTF8 = "1"
+pip install -r requirements.txt
+pip install -e .[test]
+```
+
+* La CLI escribe en UTF-8 en Windows. Aun así, se recomienda definir `PYTHONUTF8=1` en cada sesión de PowerShell para consolas antiguas y otras herramientas de Python.
+* Guarda el proyecto en una ruta corta, como `C:\work\romancodex`. Windows limita las rutas a 260 caracteres (MAX_PATH) a menos que se habilite la compatibilidad con rutas largas.
+* Define `ROMANCODEX_DATA` con el directorio que contiene los archivos reales L2 de prueba (por defecto, `data_cache` dentro del proyecto). Define `ROMANCODEX_L3_DATA` con la ruta del archivo real del mosaico L3. Las pruebas que necesitan un archivo de datos ausente se omiten.
+
+```powershell
+$env:ROMANCODEX_DATA = "C:\work\romancodex\data_cache"
+$env:ROMANCODEX_L3_DATA = "C:\work\data\mosaic_l3.asdf"
+python -m pytest -v
+```
+
+Las pruebas se ejecutaron en Windows 11 con Python 3.14 usando datos reales de MAST: 26 pasaron y 1 se omitió (la prueba L3, porque `ROMANCODEX_L3_DATA` no estaba definida). Aetherios, un agente de IA local, realizó esa prueba antes de las correcciones posteriores de compatibilidad con Windows, que todavía no se han vuelto a ejecutar en Windows.
+
+`validation_v0.2/run_validation_v02.py` es un registro congelado de la validación en Linux y contiene rutas fijas de Linux. Está sellado en `validation_v0.2/SHA256SUMS.txt`, por lo que se conserva sin cambios y no está pensado para ejecutarse tal cual en Windows.
 
 ## Línea de comandos
 

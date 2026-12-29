@@ -128,6 +128,18 @@ MESSAGES: dict[str, dict[str, str]] = {
         "en": "No public Roman WFI products matched the query.",
         "es": "Ningún producto público del WFI de Roman coincide con la consulta.",
     },
+    # Raising this error means os.replace kept failing, typically on Windows
+    # because another program holds the destination file open.
+    "destination_in_use": {
+        "en": (
+            "Could not save the downloaded file: the destination file is in use by another program: {path}. "
+            "Close the program using it and check write permissions, then try again ({reason})."
+        ),
+        "es": (
+            "No se pudo guardar el archivo descargado: el archivo de destino está en uso por otro programa: {path}. "
+            "Cierra el programa que lo usa y revisa los permisos de escritura; luego inténtalo de nuevo ({reason})."
+        ),
+    },
     "download_invalid": {
         "en": "Downloaded file is not an ASDF file: {path}",
         "es": "El archivo descargado no es un archivo ASDF: {path}",
@@ -188,6 +200,14 @@ class CorruptFileError(RomancodexError):
 
 class OutsideFootprintError(RomancodexError):
     """Raised when the requested (RA, Dec) is outside the image footprint."""
+
+
+class DestinationFileInUseError(RomancodexError):
+    """Raised when a downloaded file cannot replace its cached destination.
+
+    This separate class lets the network retry loop stop immediately, because
+    downloading the product again would not release a local file lock.
+    """
 
 
 class ResidualThresholdError(RomancodexError):

@@ -38,6 +38,11 @@ def _cli(args: list[str]):
         [sys.executable, "-m", "romancodex", *args],
         capture_output=True,
         text=True,
+        # Use UTF-8 in the child and when decoding, independent of the local
+        # Windows code page; copy the environment to keep other settings.
+        encoding="utf-8",
+        errors="replace",
+        env={**os.environ, "PYTHONUTF8": "1"},
         cwd=os.getcwd(),
     )
 

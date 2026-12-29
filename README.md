@@ -1,5 +1,7 @@
 # romancodex
 
+**English** | [Español](README.es.md)
+
 Open Python and command line utilities (MIT license) for working with real `.asdf` products from the Wide Field Instrument (WFI) of the Nancy Grace Roman Space Telescope, downloaded from the public MAST archive.
 
 **Author:** Effy Viridis (Independent Researcher, El Salvador, ORCID [0009-0004-5620-5352](https://orcid.org/0009-0004-5620-5352))
@@ -62,6 +64,32 @@ python -m venv venv
 pip install -r requirements.txt
 pip install -e .
 ```
+
+### Windows
+
+In PowerShell, create and activate the virtual environment as follows, then install the package with the testing dependencies:
+
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+$env:PYTHONUTF8 = "1"
+pip install -r requirements.txt
+pip install -e .[test]
+```
+
+* The CLI writes UTF-8 on Windows. Setting `PYTHONUTF8=1` in each PowerShell session is still recommended for older consoles and other Python tools.
+* Keep the project in a short path, such as `C:\work\romancodex`. Windows limits paths to 260 characters (MAX_PATH) unless long path support is enabled.
+* Set `ROMANCODEX_DATA` to the directory containing the real L2 test files (default: `data_cache` in the project). Set `ROMANCODEX_L3_DATA` to the path of the real L3 mosaic file. Tests that need a missing data file are skipped.
+
+```powershell
+$env:ROMANCODEX_DATA = "C:\work\romancodex\data_cache"
+$env:ROMANCODEX_L3_DATA = "C:\work\data\mosaic_l3.asdf"
+python -m pytest -v
+```
+
+The tests were run on Windows 11 with Python 3.14 using real MAST data: 26 passed and 1 was skipped (the L3 test, because `ROMANCODEX_L3_DATA` was not set). Aetherios, a local AI agent, ran that test before the subsequent Windows compatibility fixes, which have not yet been rerun on Windows.
+
+`validation_v0.2/run_validation_v02.py` is a frozen record of the Linux validation run and contains fixed Linux paths. It is sealed in `validation_v0.2/SHA256SUMS.txt`, so it is kept unchanged and is not intended to be run as is on Windows.
 
 ## Command line
 
