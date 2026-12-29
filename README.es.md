@@ -8,6 +8,8 @@ Utilidades abiertas en Python y línea de comandos (licencia MIT) para trabajar 
 
 **Versión:** 0.2.0
 
+**DOI:** [10.5281/zenodo.25769097](https://doi.org/10.5281/zenodo.25769097) (código y nota de software de cuatro páginas en Zenodo)
+
 ## Posicionamiento y qué hace
 
 romancodex no se vende como una innovación desde cero. El ecosistema de software de Roman ya cuenta con piezas maduras: [roman_datamodels](https://roman-datamodels.readthedocs.io/en/latest/roman_datamodels/datamodels/general_structure.html) y [romancal](https://roman-pipeline.readthedocs.io/en/latest/) definen y calibran los archivos ASDF de Roman, [astroquery](https://docs.astropy.org/projects/astroquery/en/stable/mast/mast_missions.html) consulta MAST, [gwcs](https://gwcs.readthedocs.io/) evalúa y aproxima sistemas de coordenadas generalizados, y [astrocut](https://astrocut.readthedocs.io/en/latest/astrocut/index.html) de MAST ([tutorial de Roman](https://spacetelescope.github.io/roman_notebooks/notebooks/roman_cutouts/roman_cutouts.html)) ya realiza recortes ASDF y FITS de Roman, incluso en lotes y desde la nube.

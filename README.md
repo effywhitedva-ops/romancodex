@@ -8,6 +8,8 @@ Open Python and command line utilities (MIT license) for working with real `.asd
 
 **Version:** 0.2.0
 
+**DOI:** [10.5281/zenodo.25769097](https://doi.org/10.5281/zenodo.25769097) (code and four-page software note on Zenodo)
+
 ## Positioning and what it does
 
 romancodex is not sold as a new invention. The Roman software ecosystem already provides mature building blocks: [roman_datamodels](https://roman-datamodels.readthedocs.io/en/latest/roman_datamodels/datamodels/general_structure.html) and [romancal](https://roman-pipeline.readthedocs.io/en/latest/) define and calibrate Roman ASDF files, [astroquery](https://docs.astropy.org/projects/astroquery/en/stable/mast/mast_missions.html) queries MAST, [gwcs](https://gwcs.readthedocs.io/) evaluates and approximates generalized world coordinate systems, and MAST's [astrocut](https://astrocut.readthedocs.io/en/latest/astrocut/index.html) ([Roman tutorial](https://spacetelescope.github.io/roman_notebooks/notebooks/roman_cutouts/roman_cutouts.html)) already makes Roman ASDF and FITS cutouts, including batch and cloud-hosted cuts.
