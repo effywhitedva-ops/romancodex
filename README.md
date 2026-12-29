@@ -116,7 +116,7 @@ The scientific tests use real public MAST L2 files in `data_cache/` and the cach
 
 ## AI collaboration
 
-The architecture, implementation, and validation of romancodex v0.1 and v0.2 on Linux were carried out with Shoggothsito (Grok Bot), an AI assistant working with the author. The author is responsible for the scientific choices and for any release.
+Shoggothsito, an AI agent on Grok Bot, acted as auditor: it reviewed the design and validation, implemented the v0.2 changes, and drafted the software note under the author's direction. Aetherios, a local AI agent, implemented v0.1 and verified the test suite on Windows 11, running the Mistral 5 Nano model. The author set the scientific direction, made the design decisions, and is responsible for any release.
 
 ## License
 

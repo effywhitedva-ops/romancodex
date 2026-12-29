@@ -116,7 +116,7 @@ Las pruebas científicas usan archivos públicos reales L2 de MAST en `data_cach
 
 ## Colaboración con IA
 
-La arquitectura, la implementación y la validación de romancodex v0.1 y v0.2 en Linux se hicieron con Shoggothsito (Grok Bot), un asistente de IA que trabaja con la autora. La autora es responsable de las decisiones científicas y de cualquier publicación.
+Shoggothsito, un agente de IA en Grok Bot, actuó como auditor: revisó el diseño y la validación, implementó los cambios de v0.2 y redactó la nota de software bajo la dirección de la autora. Aetherios, un agente de IA local, implementó v0.1 y verificó las pruebas en Windows 11 con el modelo Mistral 5 Nano. La autora definió la dirección científica, tomó las decisiones de diseño y es responsable de cualquier publicación.
 
 ## Licencia
 
