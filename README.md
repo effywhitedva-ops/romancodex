@@ -87,7 +87,7 @@ $env:ROMANCODEX_L3_DATA = "C:\work\data\mosaic_l3.asdf"
 python -m pytest -v
 ```
 
-The tests were run on Windows 11 with Python 3.14 using real MAST data: 26 passed and 1 was skipped (the L3 test, because `ROMANCODEX_L3_DATA` was not set). Aetherios, a local AI agent, ran that test before the subsequent Windows compatibility fixes, which have not yet been rerun on Windows.
+The tests were run on Windows 11 with Python 3.14 using real MAST data, after the Windows compatibility fixes: 28 passed and 1 was skipped (the L3 test, because `ROMANCODEX_L3_DATA` was not set). Aetherios, a local AI agent, ran that test, including real checks of UTF-8 output with `PYTHONUTF8=0` and of a locked destination file during download.
 
 `validation_v0.2/run_validation_v02.py` is a frozen record of the Linux validation run and contains fixed Linux paths. It is sealed in `validation_v0.2/SHA256SUMS.txt`, so it is kept unchanged and is not intended to be run as is on Windows.
 
